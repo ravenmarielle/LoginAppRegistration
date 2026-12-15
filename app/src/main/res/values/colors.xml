@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="beige">#FFFEB6</color>
+
+    <!-- Party theme (light) -->
+    <color name="party_background">#FBF6EE</color>
+    <color name="party_header">#5B3E96</color>
+    <color name="party_header_text">#FFFFFF</color>
+    <color name="party_accent">#FFC857</color>
+    <color name="party_card">#FFFFFF</color>
+    <color name="party_primary">#5B3E96</color>
+    <color name="party_on_primary">#FFFFFF</color>
+    <color name="party_text">#2B2540</color>
+    <color name="party_hint">#8A84A0</color>
+    <color name="party_input_bg">#F3EEFA</color>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="count_label">Raven\'s Count: %1$d</string>
+    <string name="count_label_start">Raven\'s Count: 5</string>
+</resources>
